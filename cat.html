@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Care Store</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color:#f8f9fa;
+        }
+
+        header{
+            background-color:#ffb6c1;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        nav{
+            background-color:#fff;
+            padding:15px;
+            text-align:center;
+            box-shadow:0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#333;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .hero{
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        .hero h2{
+            color:#333;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            color:#666;
+            max-width:600px;
+            margin:auto;
+        }
+
+        .products{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            width:250px;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:15px 0;
+        }
+
+        .card p{
+            color:#666;
+            padding:0 15px 15px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-bottom:20px;
+            padding:10px 20px;
+            background:#ffb6c1;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐱 متجر رعاية القطط</h1>
+    <p>كل ما يحتاجه قطك في مكان واحد</p>
+</header>
+
+<nav>
+    <a href="#">الرئيسية</a>
+    <a href="#">المنتجات</a>
+    <a href="#">الخدمات</a>
+    <a href="#">تواصل معنا</a>
+</nav>
+
+<section class="hero">
+    <h2>مرحبًا بكم في متجر رعاية القطط</h2>
+    <p>
+        نوفر أفضل المنتجات والخدمات لراحة وصحة قططكم،
+        من الطعام الصحي إلى الألعاب والعناية اليومية.
+    </p>
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=500" alt="طعام قطط">
+        <h3>طعام صحي للقطط</h3>
+        <p>طعام متوازن غني بالفيتامينات والمعادن.</p>
+        <a href="#" class="btn">اطلب الآن</a>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=500" alt="ألعاب قطط">
+        <h3>ألعاب ترفيهية</h3>
+        <p>ألعاب ممتعة تساعد على نشاط قطك اليومي.</p>
+        <a href="#" class="btn">اطلب الآن</a>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=500" alt="عناية قطط">
+        <h3>مستلزمات العناية</h3>
+        <p>شامبو وفرش وأدوات نظافة عالية الجودة.</p>
+        <a href="#" class="btn">اطلب الآن</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 متجر رعاية القطط | جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
